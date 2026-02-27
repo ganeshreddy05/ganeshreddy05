@@ -1,57 +1,60 @@
-<h1 align="center">Hi 👋 I'm Ganesh Reddy</h1>
-<h3 align="center">Full Stack MERN Developer 🚀</h3>
+## Hi there 👋
+
+I'm **Ganesh Reddy**, a **Full Stack MERN Developer** 🚀
+
+I'm using **React.js, Node.js, Express.js and MongoDB** to build modern web applications.
 
 ---
 
-## 👨‍💻 About Me
+### 💻 I love working with
 
-💻 MERN Stack Developer
-
-I develop modern web applications using:
-
-✔ React.js  
-✔ Node.js  
-✔ Express.js  
-✔ MongoDB  
-✔ JavaScript  
-✔ HTML  
-✔ CSS  
+![React](https://img.shields.io/badge/React-blue?style=for-the-badge&logo=react)
+![NodeJS](https://img.shields.io/badge/NodeJS-green?style=for-the-badge&logo=node.js)
+![ExpressJS](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express)
+![MongoDB](https://img.shields.io/badge/MongoDB-darkgreen?style=for-the-badge&logo=mongodb)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
+![HTML](https://img.shields.io/badge/HTML-orange?style=for-the-badge&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css3)
 
 ---
 
-## 🚀 Skills
+### 🚀 I'm working on
 
-### Frontend
-- React.js
-- HTML
-- CSS
-- JavaScript
-
-### Backend
-- Node.js
-- Express.js
-- MongoDB
-- JWT Authentication
-
-### Tools & Libraries
-- Zustand
-- TanStack Query
-- Git
-- GitHub
+• Main Project H3  
+• Full Stack MERN Application  
+• Backend API Development
 
 ---
 
-## 🛠 Current Project
+### 🌱 I'm learning
 
-### Main Project H3
+• Advanced Backend Development  
+• Clean Architecture  
+• Scalable APIs
+• Redis
+• Kafka
 
-Working as:
 
-✔ Frontend Developer  
-✔ Backend Developer
+---
+### ⚡ State Management & Tools
 
-Building Full Stack MERN Application.
+![Zustand](https://img.shields.io/badge/Zustand-purple?style=for-the-badge)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-red?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge)
 
 ---
 
-⭐ Ganesh Reddy
+### 💬 Ask me about
+
+• MERN Stack  
+• Backend Development  
+• React Development
+
+---
+
+### 📫 How to reach me
+
+• Email: ganeshreddyg99@gmail.com
+
+---
+
